@@ -1,0 +1,25 @@
+# Only documentation, approved screenshots and feedback templates belong here.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/LICENSE.txt
+!/PRIVACY.md
+!/SECURITY.md
+!/SUPPORT.md
+!/KNOWN-ISSUES.md
+!/THIRD-PARTY-NOTICES.md
+!/CONTRIBUTING.md
+!/RELEASE-NOTES.md
+!/USER-GUIDE.md
+!/assets/
+/assets/*
+!/assets/Resona.png
+!/assets/Player.png
+!/assets/About.png
+!/.github/
+/.github/*
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/bug_report.md
+!/.github/ISSUE_TEMPLATE/feature_request.md
