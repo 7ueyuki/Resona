@@ -4,37 +4,37 @@
 
 **v0.4.10 Prototype · Windows x64 · WinUI 3**
 
-[English](README.en.md) · [简体中文](README.md)
+English · [简体中文](README.zh-CN.md)
 
-## 下载 Resona
+## Download Resona
 
-[![下载 Windows x64 安装包](https://img.shields.io/badge/下载-Windows%20x64%20EXE-2463a6?style=for-the-badge)](https://github.com/7ueyuki/Resona/releases/download/v0.4.10/Resona-0.4.10-Setup-x64.exe)
+[![Download Windows x64 installer](https://img.shields.io/badge/Download-Windows%20x64%20EXE-2463a6?style=for-the-badge)](https://github.com/7ueyuki/Resona/releases/download/v0.4.10/Resona-0.4.10-Setup-x64.exe)
 
-[查看 Releases 与 SHA-256 校验文件](https://github.com/7ueyuki/Resona/releases)
+[Releases and SHA-256 checksums](https://github.com/7ueyuki/Resona/releases)
 
-当前版本处于发布草稿阶段，公开发布后下载链接即可使用。
+Verify the downloaded installer against SHA256SUMS.txt in the release assets.
 
-Resona 是一款 WinUI 3 本地音乐播放器，支持 WASAPI 独占输出、参数均衡与空间音频。
+Resona is a local music player for Windows built with WinUI 3, featuring WASAPI exclusive output, parametric EQ and spatial audio.
 
-![播放页](assets/Player.png)
+![Player](assets/Player.png)
 
-## 功能
+## Features
 
-- WASAPI 共享与独占输出，音频信号路径和格式显示
-- 按设备保存 EQ、双耳互馈、HRTF、早期反射与 ReplayGain
-- 本地曲库、歌单、收藏、封面管理
-- 深浅色主题、十种播放视效、迷你播放器
+- WASAPI shared and exclusive output with signal path information
+- Per-device EQ, crossfeed, HRTF, early reflections and ReplayGain
+- Local library, playlists, favorites and cover management
+- Light and dark themes, ten visualizations and a mini player
 
-## 安装须知
+## Installation
 
-支持 Windows 10 2004 及以上 x64 系统。安装包尚未签名，请核对来源与 SHA-256。原始输出绕过软件音量，启用前请调低硬件音量。升级前退出播放器并备份 `%LOCALAPPDATA%\Resona`。
+Windows 10 version 2004 or later, x64. The installer is unsigned. Verify its origin and SHA-256. Raw output bypasses software volume. Lower hardware volume before enabling it. Exit Resona and back up `%LOCALAPPDATA%\Resona` before upgrading.
 
-## 文档
+## Documentation
 
-[使用指南](USER-GUIDE.md) · [版本说明](RELEASE-NOTES.md) · [更新记录](CHANGELOG.md) · [故障排查](SUPPORT.md) · [已知限制](KNOWN-ISSUES.md)
+[User guide](USER-GUIDE.en.md) · [Release notes](RELEASE-NOTES.en.md) · [Changelog](CHANGELOG.en.md) · [Support](SUPPORT.en.md) · [Known limitations](KNOWN-ISSUES.en.md)
 
-[隐私说明](PRIVACY.md) · [使用许可](LICENSE.txt) · [第三方声明](THIRD-PARTY-NOTICES.md) · [反馈指南](CONTRIBUTING.md) · [安全报告](SECURITY.md)
+[Privacy](PRIVACY.en.md) · [License](LICENSE.txt) · [Third-party notices](THIRD-PARTY-NOTICES.en.md) · [Feedback](CONTRIBUTING.en.md) · [Security](SECURITY.en.md)
 
-本仓库提供闭源预览版的文档和发布附件。
+This repository hosts documentation and releases for the closed-source preview.
 
 **7ueyuki** · [7ueyuki@gmail.com](mailto:7ueyuki@gmail.com)
