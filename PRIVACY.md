@@ -1,3 +1,5 @@
+[English](PRIVACY.en.md) · 简体中文
+
 # Resona 的隐私与本地数据
 
 适用于 Windows x64 的 Resona v0.4.10 Prototype。作者为 7ueyuki，联系方式为 [7ueyuki@gmail.com](mailto:7ueyuki@gmail.com)。

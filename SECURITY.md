@@ -1,3 +1,5 @@
+[English](SECURITY.en.md) · 简体中文
+
 # 安全问题报告
 
 请将涉及非预期文件访问、数据损坏、隐私泄露或安装包异常的问题单独发送至 [7ueyuki@gmail.com](mailto:7ueyuki@gmail.com)。建议邮件主题为 `[Resona 安全报告] v0.4.10 · 简短现象`。

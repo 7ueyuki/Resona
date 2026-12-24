@@ -1,3 +1,5 @@
+[English](RELEASE-NOTES.en.md) · 简体中文
+
 # Resona v0.4.10 Prototype
 
 Windows x64 闭源预览版。本次将内部版本号从 0.5.0 调整为 0.4.10，保留已有功能。若已安装内部版，请完全退出旧版并先备份整个 `%LOCALAPPDATA%\Resona`，再使用相同安装目录。

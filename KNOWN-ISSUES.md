@@ -1,3 +1,5 @@
+[English](KNOWN-ISSUES.en.md) · 简体中文
+
 # 兼容性与已知限制
 
 适用于 Resona v0.4.10 Prototype。

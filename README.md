@@ -1,45 +1,40 @@
-<img src="assets/Resona.png" width="88" alt="Resona 应用图标">
+<img src="assets/Resona.png" width="88" alt="Resona logo">
 
 # Resona
 
-**v0.4.10 Prototype**　/　Windows x64　/　WinUI 3
+**v0.4.10 Prototype · Windows x64 · WinUI 3**
 
-Resona 是一款本地音乐播放器。你可以把专辑整理进自己的文件库，在播放页查看从原文件到输出设备的音频格式，再为不同耳机单独保存校正参数。
+[English](README.en.md) · [简体中文](README.md)
 
-[快速上手](USER-GUIDE.md) · [版本说明](RELEASE-NOTES.md) · [已知限制](KNOWN-ISSUES.md) · [故障排查](SUPPORT.md)
+## 下载 Resona
 
-![Resona 深色播放页，显示专辑信息、音源格式和设备状态](assets/Player.png)
+[![下载 Windows x64 安装包](https://img.shields.io/badge/下载-Windows%20x64%20EXE-2463a6?style=for-the-badge)](https://github.com/7ueyuki/Resona/releases/download/v0.4.10/Resona-0.4.10-Setup-x64.exe)
 
-*画面来自本版的隔离测试，使用静音文件和示例标签，设备名已隐藏。安装包不含示例曲目。*
+[查看 Releases 与 SHA-256 校验文件](https://github.com/7ueyuki/Resona/releases)
 
-## 下载与安装
+当前版本处于发布草稿阶段，公开发布后下载链接即可使用。
 
-在本仓库的 **Releases** 中找到 **v0.4.10**，展开 **Assets**，下载 `Resona-0.4.10-Setup-x64.exe` 和 `SHA256SUMS.txt`。请使用安装程序。仓库归档仅提供本页及配套资料。
+Resona 是一款 WinUI 3 本地音乐播放器，支持 WASAPI 独占输出、参数均衡与空间音频。
 
-支持 x64 Windows 10 版本 2004（内部版本 19041）及以上，建议使用仍受支持的 Windows 11。部分格式依赖系统编解码器。安装器面向当前 Windows 用户，包含 .NET 和 Windows App SDK。缺少 Visual C++ 运行库时会询问是否从 Microsoft 下载。
+![播放页](assets/Player.png)
 
-这是闭源预览版，**本次安装包尚未进行代码签名**。请核对发布来源和文件校验值。校验不符时请勿运行。旧版用户请先从托盘完全退出，备份整个 `%LOCALAPPDATA%\Resona`。曾使用内部版 0.5.0 的用户也请阅读[覆盖安装说明](SUPPORT.md)。
+## 功能
 
-## 播放体验
+- WASAPI 共享与独占输出，音频信号路径和格式显示
+- 按设备保存 EQ、双耳互馈、HRTF、早期反射与 ReplayGain
+- 本地曲库、歌单、收藏、封面管理
+- 深浅色主题、十种播放视效、迷你播放器
 
-- **音频路径**　WASAPI 共享与独占输出。查看音源、解码、处理、重采样和设备格式。符合条件的整数 PCM WAV 可以开启原始输出。
-- **耳机与扬声器**　按设备保存参数均衡。支持 ReplayGain、峰值保护、双耳互馈、HRTF 与早期反射。
-- **文件库**　按专辑、艺术家和来源目录浏览。支持歌单、收藏、重复文件识别、封面及曲目信息编辑。导入时会复制音频，请预留磁盘空间。
-- **界面与控制**　深浅色、动态专辑光效、十种播放视效、沉浸播放与迷你播放器。支持系统媒体控制、托盘和全局快捷键。
+## 安装须知
 
-> 开启原始输出前，请先调低耳放或音箱的硬件音量。原始输出会绕过播放器的软件音量和峰值保护。
+支持 Windows 10 2004 及以上 x64 系统。安装包尚未签名，请核对来源与 SHA-256。原始输出绕过软件音量，启用前请调低硬件音量。升级前退出播放器并备份 `%LOCALAPPDATA%\Resona`。
 
-<details>
-<summary>查看关于页面</summary>
+## 文档
 
-![Resona 关于页面，显示版本、作者和第三方许可入口](assets/About.png)
+[使用指南](USER-GUIDE.md) · [版本说明](RELEASE-NOTES.md) · [更新记录](CHANGELOG.md) · [故障排查](SUPPORT.md) · [已知限制](KNOWN-ISSUES.md)
 
-</details>
+[隐私说明](PRIVACY.md) · [使用许可](LICENSE.txt) · [第三方声明](THIRD-PARTY-NOTICES.md) · [反馈指南](CONTRIBUTING.md) · [安全报告](SECURITY.md)
 
-## 项目与反馈
-
-本仓库用于发布安装包、维护文档和收集问题。Resona 自有源码暂不公开。欢迎按[反馈指南](CONTRIBUTING.md)提交使用体验。安全问题请[私下报告](SECURITY.md)。
-
-[使用许可](LICENSE.txt) · [隐私与数据](PRIVACY.md) · [第三方声明](THIRD-PARTY-NOTICES.md) · [更新记录](CHANGELOG.md)
+本仓库提供闭源预览版的文档和发布附件。
 
 **7ueyuki** · [7ueyuki@gmail.com](mailto:7ueyuki@gmail.com)

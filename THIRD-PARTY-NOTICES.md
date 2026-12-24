@@ -1,3 +1,5 @@
+[English](THIRD-PARTY-NOTICES.en.md) · 简体中文
+
 # 第三方软件与数据
 
 Resona v0.4.10 使用以下组件。安装后可从“设置 → 关于 → 查看许可”打开 Notices 目录。第三方软件和数据按各自许可提供，相关权利不受 Resona 自有部分使用条款的限制。

@@ -1,3 +1,5 @@
+[English](CHANGELOG.en.md) · 简体中文
+
 # 更新记录
 
 ## v0.4.10 Prototype

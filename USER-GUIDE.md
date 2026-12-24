@@ -1,3 +1,5 @@
+[English](USER-GUIDE.en.md) · 简体中文
+
 # Resona 使用指南
 
 **v0.4.10 Prototype · Windows x64**
