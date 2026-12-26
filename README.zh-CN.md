@@ -2,17 +2,15 @@
 
 # Resona
 
-**v0.4.10 Prototype · Windows x64 · WinUI 3**
+**v0.4.13 Prototype · Windows x64 · WinUI 3**
 
 [English](README.md) · 简体中文
 
 ## 下载 Resona
 
-[![下载 Windows x64 安装包](https://img.shields.io/badge/下载-Windows%20x64%20EXE-2463a6?style=for-the-badge)](https://github.com/7ueyuki/Resona/releases/download/v0.4.10/Resona-0.4.10-Setup-x64.exe)
+[![下载 Windows x64 安装包](https://img.shields.io/badge/下载-Windows%20x64%20EXE-2463a6?style=for-the-badge)](https://github.com/7ueyuki/Resona/releases/download/v0.4.13/Resona-0.4.13-Setup-x64.exe)
 
-[查看 Releases 与 SHA-256 校验文件](https://github.com/7ueyuki/Resona/releases)
-
-下载前请核对 SHA-256 校验值。
+**[下载 Windows x64 安装包 · Resona-0.4.13-Setup-x64.exe](https://github.com/7ueyuki/Resona/releases/download/v0.4.13/Resona-0.4.13-Setup-x64.exe)**  ·  [SHA256SUMS.txt](https://github.com/7ueyuki/Resona/releases/download/v0.4.13/SHA256SUMS.txt)  ·  [GitHub Release](https://github.com/7ueyuki/Resona/releases/tag/v0.4.13)
 
 Resona 是一款 WinUI 3 本地音乐播放器，支持 WASAPI 独占输出、参数均衡与空间音频。
 
@@ -20,6 +18,9 @@ Resona 是一款 WinUI 3 本地音乐播放器，支持 WASAPI 独占输出、�
 
 ## 功能
 
+- 安装器与播放器支持 10 种语言。在「设置 → 常规 → 语言」中切换，无需暂停播放。
+- 在兼容设备上通过 WASAPI 独占直通播放 FLAC 和整数 PCM WAV。
+- 直接播放原文件。移除曲目只更新曲库，文件移动后可以重新定位。
 - WASAPI 共享与独占输出，音频信号路径和格式显示
 - 按设备保存 EQ、双耳互馈、HRTF、早期反射与 ReplayGain
 - 本地曲库、歌单、收藏、封面管理
@@ -27,7 +28,7 @@ Resona 是一款 WinUI 3 本地音乐播放器，支持 WASAPI 独占输出、�
 
 ## 安装须知
 
-支持 Windows 10 2004 及以上 x64 系统。安装包尚未签名，请核对来源与 SHA-256。原始输出绕过软件音量，启用前请调低硬件音量。升级前退出播放器并备份 `%LOCALAPPDATA%\Resona`。
+支持 Windows 10 2004 及以上 x64 系统。安装包尚未签名，请核对来源与 SHA-256。原始输出绕过软件音量，启用前请调低硬件音量。升级前退出播放器并备份 `%LOCALAPPDATA%\Resona` 及原始音乐。升级不会自动删除旧版副本。
 
 ## 文档
 

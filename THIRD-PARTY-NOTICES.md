@@ -2,7 +2,7 @@
 
 # 第三方软件与数据
 
-Resona v0.4.10 使用以下组件。安装后可从“设置 → 关于 → 查看许可”打开 Notices 目录。第三方软件和数据按各自许可提供，相关权利不受 Resona 自有部分使用条款的限制。
+Resona v0.4.13 使用以下组件。安装后可从“设置 → 关于 → 查看许可”打开 Notices 目录。第三方软件和数据按各自许可提供，相关权利不受 Resona 自有部分使用条款的限制。
 
 | 组件 | 用途 | 随附文件 |
 | --- | --- | --- |
@@ -12,7 +12,8 @@ Resona v0.4.10 使用以下组件。安装后可从“设置 → 关于 → 查�
 | [Windows App SDK 2.7.2 / WinUI 3](https://github.com/microsoft/WindowsAppSDK) | 桌面界面与 Windows 集成 | WinUI-License.txt、WinUI-Notice.txt、WindowsAppSDK-NOTICE.txt |
 | [Win2D 1.4.0](https://github.com/microsoft/Win2D) | 图形效果 | Win2D.txt |
 | [WebView2 SDK 1.0.3719.77](https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.3719.77) | 框架依赖 | WebView2-LICENSE.txt、WebView2-NOTICE.txt |
-| [Inno Setup](https://jrsoftware.org/isinfo.php) | 安装程序 | Inno-Setup-LICENSE.txt。简体中文翻译维护者为 [Zhenghan Yang (Kira)](https://github.com/kira-96/Inno-Setup-Chinese-Simplified-Translation) |
+| [libFLAC 1.5.0](https://xiph.org/flac/) | FLAC 整数解码 | Xiph.Org Foundation · BSD · libFLAC.txt |
+| [Inno Setup](https://jrsoftware.org/isinfo.php) | 安装程序 | Inno-Setup-LICENSE.txt。繁体中文消息由简体中文转换。简体中文翻译维护者为 [Zhenghan Yang (Kira)](https://github.com/kira-96/Inno-Setup-Chinese-Simplified-Translation) |
 
 [MIT Media Laboratory 的 KEMAR 测量数据](https://sound.media.mit.edu/resources/KEMAR.html)由 Bill Gardner 与 Keith Martin 于 1994 年完成。Resona 的 HRTF 功能采用其中 40 对扩散场均衡脉冲响应。数据来源、处理范围与署名见 KEMAR.txt。
 

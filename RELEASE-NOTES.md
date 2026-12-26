@@ -1,37 +1,19 @@
-[English](RELEASE-NOTES.en.md) · 简体中文
+[English](RELEASE-NOTES.en.md)
 
-# Resona v0.4.10 Prototype
+# Resona v0.4.13 Prototype
 
-Windows x64 闭源预览版。本次将内部版本号从 0.5.0 调整为 0.4.10，保留已有功能。若已安装内部版，请完全退出旧版并先备份整个 `%LOCALAPPDATA%\Resona`，再使用相同安装目录。
+**[下载 Windows x64 安装程序 · 57.5 MiB](https://github.com/7ueyuki/Resona/releases/download/v0.4.13/Resona-0.4.13-Setup-x64.exe)** · [SHA256SUMS.txt](https://github.com/7ueyuki/Resona/releases/download/v0.4.13/SHA256SUMS.txt)
 
-## 下载与核对
+- **0.4.13** 安装器和播放器支持 10 种语言。进入「设置 → 常规 → 语言」即可切换，播放不中断。托盘和全局快捷键也移到了常规页。
+- **0.4.12** 新增 FLAC 整数解码和 Bit-perfect 独占输出。若设备无法保留原采样率和有效位深，播放器会停止并提示。
+- **0.4.11** 曲库直接引用原文件。移除曲目不删除音频，文件移动后可重新定位。
 
-在 **Assets** 中下载 `Resona-0.4.10-Setup-x64.exe` 与 `SHA256SUMS.txt`。支持 Windows 10 版本 2004（19041）及更新的 x64 系统，建议使用 Windows 11。此包未签名。若需 Visual C++ 运行库，安装程序会先询问是否从 Microsoft 下载。
+Windows 10 2004 及以上版本，x64。闭源预览版，安装包未签名。升级前从托盘完全退出，备份原始音频和 `%LOCALAPPDATA%\Resona`。可用时优先使用原路径，旧版副本仍然保留。
 
-在下载目录使用 PowerShell 查看校验值。
+**启用原始输出前请先调低耳放或 DAC 音量。** 软件音量、静音与音效会被绕过。部分译文使用机器翻译辅助，欢迎反馈。
 
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Resona-0.4.10-Setup-x64.exe
-```
+English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Français · Español · Português (Brasil) · Русский
 
-本次安装包的 SHA-256 如下。字母大小写不影响比对，若值不一致请停止安装。
+SHA-256
 
-```text
-04df9056d3715a215d1d6bc8d87b117b3a0af5b2e751fc34b7fb18966211c494
-```
-
-## 本版改进
-
-- 修复部分 FLAC 文件的时长和进度条末尾定位偏差。打开旧曲库时会尝试在后台校正。
-
-- 文件库分批导入，限制副本删除范围，撤销时恢复收藏、歌单与已编辑的曲目信息。新安装不附带测试音乐。
-- 配置采用临时文件写入与备份恢复。曲库索引及备份都无法读取时暂停写入。重启恢复队列、进度、设备、音量和窗口尺寸。
-- 加强连续定位、解码格式、曲目衔接和原始输出的检查。原始输出遇到外部打开的新文件时等待手动播放。
-- 修复托盘图标资源引用，减少重复的系统媒体信息与任务栏按钮更新。限制异常封面、歌词和参数造成的影响。
-- 安装器不再内嵌 VC 运行库，补充使用许可、隐私说明、用户指南和第三方声明。
-
-## 试用前请留意
-
-首次导入会复制音频。删除库内副本后的撤销需要原文件。**原始输出会绕过软件音量，请先调低硬件音量。** 独占输出的格式取决于驱动和设备，不能保证所有设备都接受 24 位或指定采样率。
-
-安装与恢复步骤见仓库中的 SUPPORT.md，使用说明见 USER-GUIDE.md。欢迎在 Issues 反馈复现步骤。涉及私人数据或安全问题请直接联系 [7ueyuki](mailto:7ueyuki@gmail.com)。
+`b1c0d95622b018484d377a81787aee3e1f7e9b4e8927274a1113ac59e494d77d`

@@ -1,4 +1,4 @@
-﻿Resona v0.4.10 Prototype  ·  最终用户许可协议
+Resona v0.4.13 Prototype  ·  最终用户许可协议
 © 7ueyuki  ·  7ueyuki@gmail.com
 
 1. 使用许可
@@ -19,7 +19,7 @@ Resona 的自有程序、标识和文档由相应权利人保留权利。此版�
 
 4. 本地内容与数据
 
-你保留自己媒体和相关内容的权利，并应确保有权使用它们。导入会建立副本。从文件库删除会删除副本，撤销依赖原文件。请备份原始文件和曲库。程序卸载后保留用户数据。详见 Notices\Resona-Privacy.txt。
+你保留自己媒体和相关内容的权利，并应确保有权使用它们。添加仅建立文件引用。移除曲目和撤销均不修改磁盘上的音频。请备份原始文件和曲库。程序卸载后保留用户数据。详见 Notices\Resona-Privacy.txt。
 
 5. 预览版本与责任
 
@@ -41,7 +41,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
 
 1. INSTALLATION AND USE RIGHTS.
 
-    a) General. Subject to the terms of this agreement, you may install and use any number of copies of the software to develop and test your applications, solely for use on Windows. When building Generative AI applications follow the guidelines in https://learn.microsoft.com/windows/ai/rai. 
+    a) General. Subject to the terms of this agreement, you may install and use any number of copies of the software to develop and test your applications, solely for use on Windows. When building Generative AI applications follow the guidelines in https://learn.microsoft.com/windows/ai/rai.
 
     b) Included Microsoft Applications. The software may include other Microsoft applications. These license terms apply to those included applications, if any, unless other license terms are provided with the other Microsoft applications.
 
@@ -122,4 +122,3 @@ These license terms are an agreement between you and Microsoft Corporation (or o
 This limitation applies to (a) anything related to the software, services, content (including code) on third party Internet sites, or third party applications; and (b) claims for breach of contract, warranty, guarantee, or condition; strict liability, negligence, or other tort; or any other claim; in each case to the extent permitted by applicable law.
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
-

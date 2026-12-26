@@ -2,17 +2,15 @@
 
 # Resona
 
-**v0.4.10 Prototype · Windows x64 · WinUI 3**
+**v0.4.13 Prototype · Windows x64 · WinUI 3**
 
 English · [简体中文](README.zh-CN.md)
 
 ## Download Resona
 
-[![Download Windows x64 installer](https://img.shields.io/badge/Download-Windows%20x64%20EXE-2463a6?style=for-the-badge)](https://github.com/7ueyuki/Resona/releases/download/v0.4.10/Resona-0.4.10-Setup-x64.exe)
+[![Download Windows x64 installer](https://img.shields.io/badge/Download-Windows%20x64%20EXE-2463a6?style=for-the-badge)](https://github.com/7ueyuki/Resona/releases/download/v0.4.13/Resona-0.4.13-Setup-x64.exe)
 
-[Releases and SHA-256 checksums](https://github.com/7ueyuki/Resona/releases)
-
-Verify the downloaded installer against SHA256SUMS.txt in the release assets.
+**[Download for Windows x64 · Resona-0.4.13-Setup-x64.exe](https://github.com/7ueyuki/Resona/releases/download/v0.4.13/Resona-0.4.13-Setup-x64.exe)**  ·  [SHA256SUMS.txt](https://github.com/7ueyuki/Resona/releases/download/v0.4.13/SHA256SUMS.txt)  ·  [GitHub Release](https://github.com/7ueyuki/Resona/releases/tag/v0.4.13)
 
 Resona is a local music player for Windows built with WinUI 3, featuring WASAPI exclusive output, parametric EQ and spatial audio.
 
@@ -20,6 +18,9 @@ Resona is a local music player for Windows built with WinUI 3, featuring WASAPI 
 
 ## Features
 
+- Choose from 10 languages in the installer and switch during playback in **Settings → General → Language**.
+- Use bit-perfect FLAC and integer PCM WAV output on compatible WASAPI exclusive devices.
+- Play files in place, relink moved tracks and remove entries without deleting audio.
 - WASAPI shared and exclusive output with signal path information
 - Per-device EQ, crossfeed, HRTF, early reflections and ReplayGain
 - Local library, playlists, favorites and cover management
@@ -27,7 +28,7 @@ Resona is a local music player for Windows built with WinUI 3, featuring WASAPI 
 
 ## Installation
 
-Windows 10 version 2004 or later, x64. The installer is unsigned. Verify its origin and SHA-256. Raw output bypasses software volume. Lower hardware volume before enabling it. Exit Resona and back up `%LOCALAPPDATA%\Resona` before upgrading.
+Windows 10 version 2004 or later, x64. The installer is unsigned. Verify its origin and SHA-256. Raw output bypasses software volume. Lower hardware volume before enabling it. Exit Resona and back up `%LOCALAPPDATA%\Resona` and your original music before upgrading. The upgrade preserves old library copies.
 
 ## Documentation
 
