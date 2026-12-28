@@ -1,13 +1,13 @@
-[English](CONTRIBUTING.en.md) · 简体中文
+[Resona](README.md) / Feedback
 
-# 如何参与
+# Give feedback
 
-Resona 目前以闭源预览版发布。欢迎通过 Issues 反馈错误、兼容性问题和功能建议。此仓库仅维护分发资料与文档，暂不接收播放器源码或二进制补丁。
+Resona is a closed-source prototype. This repository accepts bug reports, feature suggestions and documentation feedback.
 
-- 反馈前请查看[已知限制](KNOWN-ISSUES.md)，并搜索已有问题。
-- 一条反馈聚焦一个现象。优先写明复现步骤、实际结果和预期结果。
-- 音频问题请附上播放模式、源文件格式和播放时的输出格式。涉及音量突变时，请先停止播放。
-- 提供截图前请检查曲名、设备标识、Windows 用户名和磁盘路径。请勿上传音乐、私人封面、完整日志或配置目录。
-- 如果问题可能影响文件安全或隐私，请走[私下报告渠道](SECURITY.md)。
+- [Report a bug](https://github.com/7ueyuki/Resona/issues/new?template=bug_report.md) with steps someone else can repeat. Check [troubleshooting](SUPPORT.md) first.
+- [Suggest a feature](https://github.com/7ueyuki/Resona/issues/new?template=feature_request.md) by describing the task, what gets in the way and the outcome you want.
+- For documentation or translation issues, include the page or screen, the language, the current wording and your suggested correction.
 
-文档勘误也可通过 Issue 提交。谢谢你帮助改进 Resona。
+Search [existing issues](https://github.com/7ueyuki/Resona/issues) before opening a new one. To add evidence to an existing report, comment with your version and the result you observed.
+
+Public reports are visible to everyone. Remove personal paths, device IDs, account details and private artwork. Keep audio files, library indexes and full logs private. Send security or privacy concerns through [private reporting](SECURITY.md).

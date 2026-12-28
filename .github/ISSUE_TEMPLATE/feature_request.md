@@ -1,17 +1,18 @@
 ---
-name: 功能建议
-about: 描述希望改进的播放或管理体验
-title: "[建议] "
+name: Feature request
+about: Suggest a change that would improve a specific listening or library task
+title: "[Feature] "
+labels: enhancement
 ---
 
-## 使用场景
+## What are you trying to do?
 
-你正在进行什么操作，遇到了什么不便？
+Describe your workflow and the part that gets in the way.
 
-## 希望的变化
+## What would help?
 
-你希望如何使用这项功能？哪些现有行为应当保留？
+Explain the change you would like and any behavior you want to keep.
 
-## 验收方式
+## How would you test it?
 
-用一个具体例子说明怎样算解决了问题。请勿附带私人音频或未经授权的素材。
+Give one example of a successful result. Keep private files and identifying details out of the report.

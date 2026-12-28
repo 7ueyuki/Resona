@@ -1,35 +1,63 @@
-Resona v0.4.13 Prototype  ·  最终用户许可协议
+Resona v0.5.4 Prototype  ·  End User License Agreement
 © 7ueyuki  ·  7ueyuki@gmail.com
 
-1. 使用许可
+1. License
 
-如果同意本协议，你可以在自己拥有或有权使用的 Windows 设备上安装和运行本版本，用于播放、管理本地音频和评估软件。你可以保留必要的个人备份。不同意时请取消安装。
+If you accept these terms, you may install and run this version on Windows devices you own or are authorized to use, to play and manage local audio and evaluate the software.
 
-2. 权利归属
+You may keep necessary personal backups. If you disagree, cancel installation.
 
-Resona 的自有程序、标识和文档由相应权利人保留权利。此版本以闭源二进制形式提供。除本协议、适用法律或第三方许可另有允许外，未授予对 Resona 自有部分进行再发布、重新打包、转售、出租、修改、反编译、反汇编或逆向工程的权利。欢迎分享作者发布页的链接。
+2. Ownership
 
-3. 第三方组件与例外
+The rights holders retain their rights in the proprietary software, branding and documentation of Resona. This version is distributed as a closed-source binary.
 
-第三方软件和数据按各自许可提供。相应许可及声明位于安装目录的 Notices 文件夹。针对这些组件，本协议不得限制其许可或适用法律赋予你的权利。
+Except as permitted by these terms, applicable law or third-party licenses, you may not redistribute, repackage, resell, rent, modify, decompile, disassemble or reverse engineer the proprietary components of Resona.
 
-本软件使用 TagLibSharp 2.3.0，按 GNU LGPL 2.1 许可提供。允许为你自己的使用而修改本软件，允许为调试这些修改而逆向工程。你可以用接口兼容的修改版替换独立的 TagLibSharp.dll。库的对应源码和许可分别为 Notices\TagLibSharp-Source.zip 和 Notices\TagLibSharp-LGPL.txt。
+You are welcome to share the link to the official release page.
 
-本协议附录中的 Microsoft Windows App SDK 条款适用于随附的相应 Microsoft 组件。安装即表示你同意遵守适用的附录条款。Microsoft 不为 Resona 提供担保或支持。
+3. Third-party components and exceptions
 
-4. 本地内容与数据
+Third-party software and data are subject to their own licenses. Licenses and notices are in the Notices folder in the installation directory.
 
-你保留自己媒体和相关内容的权利，并应确保有权使用它们。添加仅建立文件引用。移除曲目和撤销均不修改磁盘上的音频。请备份原始文件和曲库。程序卸载后保留用户数据。详见 Notices\Resona-Privacy.txt。
+This agreement does not restrict rights granted by those licenses or by applicable law.
 
-5. 预览版本与责任
+This application uses TagLibSharp 2.3.0 under the GNU LGPL 2.1.
 
-本版本用于预览，可能存在兼容性问题、中断或数据损失。请在启用原始输出前调低硬件音量。作者不承诺持续维护、特定设备兼容性、无中断或数据恢复能力。在适用法律允许的范围内，软件按现状提供，作者不承担因使用本预览版造成的间接损失。本协议不排除依法不得排除的责任或用户权利。
+You may modify this application for your own use and reverse engineer it to debug those modifications.
 
-6. 停止使用与反馈
+You may replace the separate TagLibSharp.dll with a modified version that has a compatible interface.
 
-你可以随时停止使用并卸载程序。技术问题和许可咨询可联系 7ueyuki@gmail.com。请勿发送完整曲库或未脱敏的私人文件。
+Library source code and license   Notices\TagLibSharp-Source.zip  ·  Notices\TagLibSharp-LGPL.txt
 
-附录  ·  Microsoft Windows App SDK 原文
+The Microsoft Windows App SDK terms in the appendix apply to the corresponding Microsoft components included in this application. By installing, you accept the applicable appendix terms.
+
+Microsoft provides no warranty or support for Resona.
+
+4. Local content and data
+
+You retain rights to your media and related content. Make sure you have permission to use them.
+
+Adding a track creates a file reference only. Removing a track or undoing removal does not change audio files on disk.
+
+Back up your original files and library. Uninstalling the application leaves user data in place.   Notices\Resona-Privacy.txt
+
+5. Preview and liability
+
+This preview may cause compatibility problems, interruptions or data loss. Lower the volume on your hardware before enabling direct output.
+
+The author does not guarantee continued maintenance, compatibility with specific devices, uninterrupted operation or data recovery.
+
+To the extent permitted by law, the software is provided as is and the author is not liable for indirect losses resulting from use of this preview.
+
+This agreement does not exclude liability or user rights that cannot be excluded by law.
+
+6. Discontinuation and feedback
+
+You may stop using and uninstall the application at any time. For technical and licensing questions, contact the author.   7ueyuki@gmail.com
+
+Do not send your entire library or private files containing sensitive information.
+
+Appendix · Original Microsoft Windows App SDK terms
 
 MICROSOFT SOFTWARE LICENSE TERMS
 MICROSOFT WINDOWS APP SDK

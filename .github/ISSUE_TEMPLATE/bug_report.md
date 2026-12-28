@@ -1,30 +1,30 @@
 ---
-name: 错误或兼容性问题
-about: 报告能够复现的运行、播放或界面问题
-title: "[问题] "
+name: Bug report
+about: Report a reproducible problem with playback, the library, installation or the interface
+title: "[Bug] "
+labels: bug
 ---
 
-<!-- 文件安全、隐私或疑似漏洞请直接联系 7ueyuki@gmail.com。不要公开音频、完整日志、个人信息和设备标识。 -->
+<!-- For security or privacy issues, email 7ueyuki@gmail.com privately. Remove personal paths, device IDs and private content. -->
 
-## 现象和预期
+## What happened?
 
-请分别说明实际结果和期望结果。
+Describe what you expected and what you observed.
 
-## 最少复现步骤
+## Steps to reproduce
 
 1.
 2.
 3.
 
-## 使用环境
+## Environment
 
-- Resona 版本与 Windows 内部版本
-- 全新安装或从哪个版本升级
-- 音源格式、采样率、位深及声道数
-- 设备型号和驱动版本，播放时显示的输出格式
-- 共享、独占或原始输出，已启用的音频处理
-- 界面问题请附屏幕缩放比例和是否启用动画
+- Resona version and Windows build
+- Fresh installation or upgrade from which version
+- How often the problem occurs
 
-## 补充材料
+## Relevant details
 
-可选填脱敏后的错误码与局部截图。
+<!-- For audio issues, include file format, sample rate, bit depth, channels, output mode, device model, driver version and active effects. For display issues, include scaling, refresh rate and Windows animation settings. -->
+
+<!-- Optional: a redacted error code or a cropped screenshot. Keep full logs, private audio and library data off GitHub. -->

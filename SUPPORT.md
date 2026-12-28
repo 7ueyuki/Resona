@@ -1,44 +1,37 @@
-[English](SUPPORT.en.md) · 简体中文
+[Resona](README.md) / Support
 
-# 安装、故障排查与恢复
+# Troubleshooting and recovery
 
-## 安装和覆盖安装
+## Playback
 
-1. 在项目的 Releases 页选择 v0.4.13。将安装器和 SHA256SUMS.txt 保存到同一目录。在该目录打开 PowerShell，执行下面的命令，把结果与发布说明及校验文件核对。
+| Symptom | First checks |
+| --- | --- |
+| Silence or a busy device | Lower hardware volume, disable direct output and test shared mode. Check the device in the bottom bar. Close any other app holding exclusive access. |
+| Output bit depth or rate differs from the file | Click the format line during playback. Compare the source and output, then check the [mode requirements](docs/audio.md). Windows and driver settings can affect the result. |
+| Direct output refuses a file | Confirm integer PCM WAV or a supported FLAC with a declared sample count. Check the device's supported rates and bit depths. For other files, switch to shared or ordinary exclusive mode. |
+| Music stops after a device change | Reconnect or select an output. Check hardware volume before resuming. If needed, confirm direct output again. |
+| A gap between tracks | Turn off shuffle and check format and gain matching. See [gapless playback](docs/audio.md#gapless-playback). |
+| A track is missing | Reconnect its drive or cloud folder, or use **… → Locate audio file…** to relink it. |
 
-   ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath .\Resona-0.4.13-Setup-x64.exe
-   ```
+## Lyrics and appearance
 
-2. 旧用户请从托盘右击退出，确认任务管理器里已没有 Resona 进程。把 `%LOCALAPPDATA%\Resona` 完整复制到另一个位置。不要把备份放进程序目录。
-3. 双击安装程序，阅读许可，选择程序安装位置和是否创建桌面图标。默认目录为 `%LOCALAPPDATA%\Programs\Resona`。请将程序和曲库分开存放。系统会增加音频文件的“打开方式”选项，保留当前默认播放器。
-4. 若已安装旧版，可使用相同安装位置覆盖。完成后在“设置 → 关于”确认 `v0.4.13 Prototype`。确认曲目数量、收藏与设备设置，再开始整理曲库。
+**Lyrics are missing.** Match the file names exactly, including spaces. Keep the `.lrc` beside the audio file, include timestamps and reopen lyrics with **L**. Save the file as UTF-8 if characters look wrong.
 
-请另行备份原始音频。旧版用户若需退回之前的构建，请先单独保存现在的数据。完全退出，使用自己保存的可信旧安装器和与该版本匹配的完整备份。请勿同时运行多个版本或混用不同时间的索引和音频目录。
+**The light is static.** Check lighting and movement speed under **Settings → Appearance**. Windows animation settings and high contrast can limit motion. Audio response requires an active signal and is bypassed in direct mode.
 
-## 常见问题
+**The background looks different.** Check Windows transparency settings and the selected material. Resona can use a simpler rendering path when GPU effects are unavailable.
 
-**Windows 无法验证发布者。** 本次安装包未进行代码签名。先核对来源与校验值。SHA-256 可以帮助检查下载内容是否一致，不能单独确认发布者身份。若无法确认来源或系统策略阻止安装，请停止，勿关闭系统防护。
+## Recover a library
 
-**安装程序要求运行库。** 已具备所需组件时可离线安装。缺少组件时可同意安装程序从 Microsoft 下载并核验，或通过 [Microsoft 官方页面](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)获取最新受支持的 x64 运行库。按提示重启后再运行 Resona 安装器。静默安装不会主动下载。
+If Resona cannot safely read the index, **stop importing or editing tracks**.
 
-**没有声音，或设备只显示 16 位。** 先暂停，降低硬件音量，关闭原始输出，检查设备与系统音量。用共享模式确认同一文件可以播放，再退出可能占用设备的程序，切回独占。点击音质行查看音源与实际设备格式。若仅特定采样率受限，请记录设备型号、驱动版本和音源格式。
+1. Exit Resona, including the tray icon. Make a separate copy of the entire `%LOCALAPPDATA%\Resona` folder, including any `.bak`, `.invalid` and `Music` entries.
+2. Check that your original music is accessible and backed up. Library settings alone cannot restore audio.
+3. Resona checks the current index and its backup before looking for a legacy index. If recovery still fails, keep the current copy intact and restore a known-good, complete backup under the same Windows user and paths while the app is closed.
+4. Reopen Resona and check playlists, edits and playback. Relink any moved tracks. If you lack a known-good backup, keep the data folder for recovery and contact the author before replacing files.
 
-**个别音频打不开或定位较慢。** 检查原文件是否完整、系统是否具备相关编解码器。部分压缩格式会从头解码到目标位置，较长文件的定位可能需要等待。切勿反复导入同一文件来修复。
+See [what Resona stores](docs/privacy.md) and [upgrade instructions](docs/install.md#upgrade-from-an-earlier-version).
 
-**窗口消失但还在播放。** 检查 Windows 通知区域和折叠图标。单击托盘图标恢复，右击退出。想关窗即退出，可在设置的常规页关闭最小化到托盘。
+## Get help
 
-**旧图标没有更新。** 先核对“关于”中的版本。若是任务栏或开始菜单固定的旧快捷方式，取消固定后从新版快捷方式重新固定即可。
-
-## 曲库异常时的恢复顺序
-
-1. 看到“文件库索引无法安全读取”时，先停止导入或删除。完全退出后复制整个数据目录，保留 `Music`、`Covers`、`.bak` 和 `.invalid` 文件。
-2. 确认系统盘有可用空间，目录具备读写权限。播放器会尝试读取上一份可用索引。若能恢复，请逐项核对最近的增删改动。自动备份可能晚于或早于某项操作。
-3. 若索引与备份都损坏，程序会暂停曲库写入。有完整备份时，在播放器关闭后将当前目录改名保存，再把同一 Windows 用户下的整套备份恢复到原路径。不要直接覆盖唯一副本。
-4. 没有可用备份时，先备份原始音频，再把旧版 `Music` 中仍存在的音频复制到数据目录以外并验证能打开。保留原目录副本，再使用新的空曲库导入已救出的文件。歌单、自定义标题和封面可能无法找回。
-
-## 卸载和反馈
-
-在 Windows 设置 → 应用中卸载 Resona。程序会保留数据目录。需要清理时请先阅读[隐私与数据说明](PRIVACY.md)，避免删除唯一一份音乐。
-
-普通问题可使用本仓库的反馈模板。请附上版本、系统内部版本、复现步骤，以及与问题有关的设备与格式。诊断目录可从设置 → 常规页打开。仅提供经过检查的必要片段。安全相关问题请参考[安全报告说明](SECURITY.md)。
+[Report a reproducible issue](https://github.com/7ueyuki/Resona/issues/new/choose) with the app version, Windows build and a short set of steps. Remove personal information from screenshots and error messages. For sensitive matters, use the [private reporting channel](SECURITY.md).
