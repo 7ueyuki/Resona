@@ -8,7 +8,7 @@ A local music player for Windows. Play music from your own folders, follow synce
 
 Windows 10 version 2004 or later · WinUI 3 · Unsigned prototype
 
-![Resona 0.5.4 showing album artwork, track details, playback controls and the selected output](assets/Player.png)
+![Resona 0.5.4 with an empty library and options to add files or a folder](assets/Welcome.png)
 
 ## Start listening
 
